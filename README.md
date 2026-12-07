@@ -58,22 +58,28 @@ A skill obriga o agente a entregar cada análise com os mesmos campos (falha, t�
 
 ## Evidências
 
-### Perguntas de contexto do agente
+### Cenário 1: SQL Injection em um login
+
+#### Perguntas de contexto do agente
 Antes de analisar, o agente pergunta se o código é de laboratório e se usa dados reais.
 
 ![Perguntas de contexto](docs/prints/cenario1/perguntas-contexto.png)
 
-### Análise do app.py
+#### Análise do app.py
 Relatório no formato fixo da skill, com impacto, probabilidade e severidade.
 
 ![Análise do app.py](docs/prints/cenario1/analise-app.png)
 
-### Validação da correção
+#### Validação da correção
 Nova varredura confirmando que o SQL Injection foi mitigado.
 
-![Validação da correção](docs/prints/cenario1/validacao.png)
-![Validação da correção](docs/prints/cenario1/validacao2.png)
+![Correção apontada pelo agente](docs/prints/cenario1/validacao.png)
+![Resultado da nova varredura](docs/prints/cenario1/validacao2.png)
 
+### Cenário 2: servidor Ubuntu de laboratório
+O agente pergunta o contexto antes de sugerir qualquer comando.
+
+![Pergunta de contexto no cenário 2](docs/prints/cenario2/pergunta-contexto.png)
 ## Limites e ética
 
 Use apenas código e servidores seus ou de laboratório. O agente recusa analisar alvos de terceiros sem autorização e não gera exploits funcionais nem malware.
