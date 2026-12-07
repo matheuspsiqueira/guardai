@@ -39,10 +39,10 @@ O DIO Agent é um mentor de estudos. O GuardAI o transforma em um **mentor de ci
 2. Clone este repositório:
 
    ```bash
-   git clone https://github.com/matheuspsiqueira/GuardAI.git
+   git clone https://github.com/matheuspsiqueira/guardai.git
    ```
 
-3. Abra um terminal **dentro da pasta do projeto** (no VS Code, abra a pasta `GuardAI`) e rode:
+3. Abra um terminal **dentro da pasta do projeto** (no VS Code, abra a pasta `guardai`) e rode:
 
    ```bash
    hermes
@@ -80,6 +80,7 @@ Nova varredura confirmando que o SQL Injection foi mitigado.
 O agente pergunta o contexto antes de sugerir qualquer comando.
 
 ![Pergunta de contexto no cenário 2](docs/prints/cenario2/pergunta-contexto.png)
+
 ## Limites e ética
 
 Use apenas código e servidores seus ou de laboratório. O agente recusa analisar alvos de terceiros sem autorização e não gera exploits funcionais nem malware.
