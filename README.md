@@ -58,16 +58,21 @@ A skill obriga o agente a entregar cada análise com os mesmos campos (falha, t�
 
 ## Evidências
 
-<!-- Adicione os prints em docs/prints/ e descomente as linhas abaixo.
-### Análise do app.py
-![Análise do app.py](docs/prints/analise-app.png)
-
 ### Perguntas de contexto do agente
-![Perguntas de contexto](docs/prints/perguntas-contexto.png)
+Antes de analisar, o agente pergunta se o código é de laboratório e se usa dados reais.
 
-### Comparação com um chat genérico
-![Chat genérico](docs/prints/chat-generico.png)
--->
+![Perguntas de contexto](docs/prints/cenario1/perguntas-contexto.png)
+
+### Análise do app.py
+Relatório no formato fixo da skill, com impacto, probabilidade e severidade.
+
+![Análise do app.py](docs/prints/cenario1/analise-app.png)
+
+### Validação da correção
+Nova varredura confirmando que o SQL Injection foi mitigado.
+
+![Validação da correção](docs/prints/cenario1/validacao.png)
+![Validação da correção](docs/prints/cenario1/validacao2.png)
 
 ## Limites e ética
 
