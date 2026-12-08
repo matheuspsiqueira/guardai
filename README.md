@@ -27,6 +27,7 @@ O DIO Agent é um mentor de estudos. O GuardAI o transforma em um **mentor de ci
 | [`exemplos/app_vulneravel.py`](exemplos/app_vulneravel.py) | **Novo.** Login vulnerável a SQL Injection, só para laboratório |
 | [`agent/app.py`](agent/app.py) | Versão corrigida, com consulta parametrizada |
 | [`docs/cenarios-de-teste.md`](docs/cenarios-de-teste.md) | **Novo.** Cenários e prompts de teste |
+| Removidos | **Removidos.** Skills, conhecimentos e docs específicos da plataforma DIO (plano de estudos, destravar desafio, Carreira AI Builder, glossário etc.), para manter só a especialização em cibersegurança. |
 
 ## Como rodar
 
